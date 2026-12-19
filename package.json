@@ -1,0 +1,12 @@
+{
+  "name": "state-regulatory-fee-calculators",
+  "version": "1.0.0",
+  "private": true,
+  "description": "State Regulatory Fee & Surety Bond Calculators",
+  "scripts": {
+    "test": "node --test tests/math.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
